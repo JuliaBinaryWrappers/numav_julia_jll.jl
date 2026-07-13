@@ -1,509 +1,509 @@
 [[numav_julia]]
 arch = "aarch64"
-git-tree-sha1 = "ea1cc327e2c8f9c4585e842c3dd2bd6da5cb0478"
+git-tree-sha1 = "2dbc8a5c3a7ea35e1f64c2b50129535f33d77fba"
 julia_version = "1.10.0"
 os = "macos"
 
     [[numav_julia.download]]
-    sha256 = "fa2fa29966fb0c727a34d74a7f440a6fb1e892695fc149adce800b9883f09c55"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-apple-darwin-julia_version+1.10.0.tar.gz"
+    sha256 = "c47489f64cc73fa218a9f080c497e4cc16fac4141c11ba631a16c9d183462df0"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-apple-darwin-julia_version+1.10.0.tar.gz"
 [[numav_julia]]
 arch = "aarch64"
-git-tree-sha1 = "d4a082cadd24797bf4abc253b6a75bb8525729b6"
+git-tree-sha1 = "63fdab4c8a7c06a05ed37605bc060b3eb57e3cbf"
 julia_version = "1.11.1"
 os = "macos"
 
     [[numav_julia.download]]
-    sha256 = "d80a03b05f326ff5ef068eee6c0942f10955305db685bf4cd31048837e015002"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-apple-darwin-julia_version+1.11.1.tar.gz"
+    sha256 = "3d327b3f52ea6b3e9a911b883479fc7383b7ddc79a9473e7f89390d70f809537"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-apple-darwin-julia_version+1.11.1.tar.gz"
 [[numav_julia]]
 arch = "aarch64"
-git-tree-sha1 = "f05888575fb9c2b1683d13b5cb9b76d3a8c7af2c"
+git-tree-sha1 = "639895b5a8a15c28ec549bb0de31f581a67b0325"
 julia_version = "1.12.0"
 os = "macos"
 
     [[numav_julia.download]]
-    sha256 = "99101e896e80fc7e6d530dd66f581b1f3139cd933e544acfe0eb48470b70a058"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-apple-darwin-julia_version+1.12.0.tar.gz"
+    sha256 = "499a61db5000e575b711955308487724db207ce90b0bfc961c22895eadf18b51"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-apple-darwin-julia_version+1.12.0.tar.gz"
 [[numav_julia]]
 arch = "aarch64"
-git-tree-sha1 = "0b102d6862a707c194cd9a3818a1434b1a37a439"
+git-tree-sha1 = "4a4cd0fdb317da714dcef63b3d2197941297011a"
 julia_version = "1.13.0"
 os = "macos"
 
     [[numav_julia.download]]
-    sha256 = "32c7f903050e90c925d871c17fef84f5401c604fcc7bdefa861a7c5c935f813b"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-apple-darwin-julia_version+1.13.0.tar.gz"
+    sha256 = "bee64211ed6d9f0714be41e31fff1ae89b286084fb62e5f19c5847a44cd42638"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-apple-darwin-julia_version+1.13.0.tar.gz"
 [[numav_julia]]
 arch = "aarch64"
-git-tree-sha1 = "8ff1a7e691f24d6e698289198418fb391456c941"
+git-tree-sha1 = "f2541f20a5fba9c258b86f38117537e7af86eb07"
 julia_version = "1.14.0"
 os = "macos"
 
     [[numav_julia.download]]
-    sha256 = "41f4995d724e14d2a57fca06217f19a61302ce8a5667713d597cd260fa414155"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-apple-darwin-julia_version+1.14.0.tar.gz"
+    sha256 = "353763d0bd987f74f9244b5cf21775aed7327eed368a66580c638c7959191f37"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-apple-darwin-julia_version+1.14.0.tar.gz"
 [[numav_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3bdc69ad7b89cf7ea8e74db5c44e591d284795f0"
+git-tree-sha1 = "13ced00c1defe101948895d61264744d96775acc"
 julia_version = "1.10.0"
 libc = "glibc"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "ebf0afe8963c24fb63ae167e77b77bec709a6b9ba7ae7fe7b4142ebf10b044d6"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "55096fe630f59a08a7508236369901fc40cc96df31a010e69e006fbf263181ec"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
 [[numav_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9128332b2dd97b9b58d1bb499059ed8e4957cb17"
+git-tree-sha1 = "97e2ec2571e6954deacdeb3c669cd7ec4f22479b"
 julia_version = "1.11.1"
 libc = "glibc"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "cfd371c915562d2f2cefe7b8e8194c9f67ed9785423f36b7515cc57df6d4681d"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "c109e5ac4fb0ecad8e1b6de81eac16dadba1b5d9d067669fc8ee45be5b8b184a"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
 [[numav_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6756a5b42e96b39d634339c1f81bf9e541cc4680"
+git-tree-sha1 = "1df5934fb5308a211cc420766472e6ca34058cf6"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "be10feb5b12428d67ce4063f304f61c2b6b4534d83671f0707c10b5d0d4d2b1c"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "3084cbaf7a44ca1f7b79833ae27e8962c2d125208ebfcc0eb5643a68b4fee14e"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[numav_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4f6dd45902fd79f61a161359a6eee1c65eac5d88"
+git-tree-sha1 = "d1e7333927c62178f0b9f8d782e0662a5e038826"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "bd597da787ba0814253cfe1a37dd3dbb19715c1052d4b6733ed0253fa248d57f"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "a396678f262bef8d5778171583473fceafb3da0a76aaa14ab2983b6fba003a71"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[numav_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "01362fa9ab73b2af37345ca8429dbf65384f4ee7"
+git-tree-sha1 = "c1abb00b4cd9abf51f07f34f7a11be48f99f2943"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "97f8ac473fbf065e4798f3484fe4f760de85ed59b5dd2768d4edebe1a2dca64b"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "5c92d353280ed07168217e90d8e714e4b2a501b628cd7abc91c8ecd78e5ca644"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
 [[numav_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "fba93455e20317f311eb13acfcc3abb5428607ba"
+git-tree-sha1 = "a6735994dd91c76126d7ce77ebfe0f89c3f37f62"
 julia_version = "1.10.0"
 libc = "musl"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "05f3d57512f7e0cb3ed13e27986b297dc7349cdb8ee52c5b06651f75699d7922"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-linux-musl-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "e805d05d33d3d5055e2ce546f5ab341e7d8c9c40358e2884347b04dd6f762321"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-linux-musl-cxx11-julia_version+1.10.0.tar.gz"
 [[numav_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "47ef3d9ce157c235d7afeb260d1fe85908bc61c2"
+git-tree-sha1 = "f86d53d0ce109df33122cb17900fc7fa7f3d24cf"
 julia_version = "1.11.1"
 libc = "musl"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "b8b3117da1f240ace59ed3ce641c74da43806fe17f4ac20324311d1873fc96e2"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-linux-musl-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "4a8b02469241cd0b949339c7e64caf00677675785ee371bd91691725d91cb8c0"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-linux-musl-cxx11-julia_version+1.11.1.tar.gz"
 [[numav_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ebe195dcfc2dd0825a2696486a538ae18317efcc"
+git-tree-sha1 = "a3dc1ca45be751d0faec87048bd3662e22242f6e"
 julia_version = "1.12.0"
 libc = "musl"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "91e6251ea30d373215257c8cbce4cace829e7e6521a22ef7ec4e2162c4b252e7"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-linux-musl-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "498960899c99ffb9bb0634ed4f976c4a1afa062f027e3249eaff5d820618733f"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-linux-musl-cxx11-julia_version+1.12.0.tar.gz"
 [[numav_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2817e12d1b4f6ee0cde2aa0dd820e838378b5f5c"
+git-tree-sha1 = "98a502294e0e6e8999d767e6d0ea141a7c933a12"
 julia_version = "1.13.0"
 libc = "musl"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "908c9e899da39527e95d746a4b6d751f1b547d7f2c26562d4f17edd10ddd0b5d"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-linux-musl-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "88d99c62e8ed1e04e68d515b3ad1dac9a1878a4331129e43fd52894ec938c967"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-linux-musl-cxx11-julia_version+1.13.0.tar.gz"
 [[numav_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d94b6e453168d8450350998e378d3153439ff86d"
+git-tree-sha1 = "b57dacaa5db20e600d210b491f224e3c3a9c38a4"
 julia_version = "1.14.0"
 libc = "musl"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "4d78f92f8d89be2e49186f937920fd9a5b4067516082c544d1b57f84ab059215"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-linux-musl-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "ed83c10b95090bd01bd0b3d8487a5642a7c3a49b1932c7b0a3ac5d251e7d368f"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-linux-musl-cxx11-julia_version+1.14.0.tar.gz"
 [[numav_julia]]
 arch = "aarch64"
-git-tree-sha1 = "34472793056b756d35d21f69ff9c0fc841a03769"
+git-tree-sha1 = "8052d7d275f455bed552fe1995831ce1843bed33"
 julia_version = "1.12.0"
 os = "freebsd"
 
     [[numav_julia.download]]
-    sha256 = "8370a5e9f03986053c6ebb053a83e81d85d6430c1e67f87a79e3196912ba4b2a"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-unknown-freebsd-julia_version+1.12.0.tar.gz"
+    sha256 = "c5529ec7a29af187b570b7cb121c6391a2f7116f589dd3efdb97e4e6a4324121"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-unknown-freebsd-julia_version+1.12.0.tar.gz"
 [[numav_julia]]
 arch = "aarch64"
-git-tree-sha1 = "1bcf0ff97a2292bb9583509e1de72dfe606e3230"
+git-tree-sha1 = "b897562049d27418d65d631b616588b61e06e9f8"
 julia_version = "1.13.0"
 os = "freebsd"
 
     [[numav_julia.download]]
-    sha256 = "f69df022df45754c8c60381552462324a06c307f4fb7a56a7fbf9deaad104aaf"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-unknown-freebsd-julia_version+1.13.0.tar.gz"
+    sha256 = "1a8602d8dee19aa9b253ff51fb7695c7d6be942044786ef2b4c8e4abd7a8c7cf"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-unknown-freebsd-julia_version+1.13.0.tar.gz"
 [[numav_julia]]
 arch = "aarch64"
-git-tree-sha1 = "14bce8691449392b58098bff7ea47ff0dc0451f4"
+git-tree-sha1 = "160ebcc72df025f7d7bfa0f10052cf92ba6beb18"
 julia_version = "1.14.0"
 os = "freebsd"
 
     [[numav_julia.download]]
-    sha256 = "aeb49c3dcb296c6f812d691e99c37023c9f6af419f19955830ca362ede997abc"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.aarch64-unknown-freebsd-julia_version+1.14.0.tar.gz"
+    sha256 = "56bfb03586a1f64221ce558c41291372ffbdb1d51b10aeee39494d497acb178a"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.aarch64-unknown-freebsd-julia_version+1.14.0.tar.gz"
 [[numav_julia]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "89514ed8da3b8860e462831d872b4ae282d0bfd1"
+git-tree-sha1 = "01997bd69fb6109f7ca305941995090fc7433275"
 julia_version = "1.10.0"
 libc = "glibc"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "bda919ff66460fcc5641ea74d4c2ee9e9f244fc8744abdb8e45bf2f876203d91"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.powerpc64le-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "43af8b2b49f7d0c034c81c457076f8f93c31bcc4fd0ac6888a54843442ffd494"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.powerpc64le-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
 [[numav_julia]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "682863b520078e4aa8e2f268c904bd3671832cbd"
+git-tree-sha1 = "fb517be923cc5cb1213ab81995f07e9560f1c3ca"
 julia_version = "1.11.1"
 libc = "glibc"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "82c06c26c4251dd751a9d0f587d4d75ee0360d9fbf110a55e64a859f649dbb0a"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.powerpc64le-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "4a3743d2cef4f95cfca0bf778137a3af31dd1c820cf647a5dc9e48e9c7c4568e"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.powerpc64le-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
 [[numav_julia]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9c4d801c945ea9143548884d64c086262fbbc118"
+git-tree-sha1 = "6da321c2ed7cd8ebacc3815a857e94d6a61e3f3d"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "c705e60b2d4daa0d10a7413360940d081622ec649f7517b333c5973330ff2749"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.powerpc64le-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "d4a5dcd76338b6456df8019a539494bbbfc40e993c468d4d7d30314c0a1bae39"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.powerpc64le-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[numav_julia]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "09bb70f6ced965b5c1760a083f1e0d50602d8cb4"
+git-tree-sha1 = "33c2881867e4960d984876e88addf2c994cc3778"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "6fe9b2ee872003ff008694191641f2ef33186bbafa6fc88e668f50558035d270"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.powerpc64le-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "045c8b6ad9c8083f3b54fdadd40b74cc60b381e6d30d301e8f6405c97ea16602"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.powerpc64le-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[numav_julia]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1dcf6497113d469e5df72569136ed1213a81bf1a"
+git-tree-sha1 = "dc2cdf3eb20826568c66636421e7299d373317b3"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "86807bdf60afdb9f39aeda012e171046c6dc416143e11f192a6141427c4975d5"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.powerpc64le-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "53b8f728987f4028c92d80cb1be59b907d0e94cf6b1241706fda5fc26ca95b4b"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.powerpc64le-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
 [[numav_julia]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "eb36a4c405b9a56aaa5b098cc2a2b66b3650c9d5"
+git-tree-sha1 = "8ea1923ebfa4bdc9e613037c816dd1141d12aa55"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "91d7c8f8958efa4916fb4a6a69cd93399768190016bcee3e7ee2ffff43bb1224"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.riscv64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "c6886d265f9461f794234106ea924396a56a8214d61beef714e6230d0a75f867"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.riscv64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[numav_julia]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3a69387e8c473a14024da99ce367ff2d0d07e4da"
+git-tree-sha1 = "e4fe76cc98df8854241f9db74992084d2ee44e2d"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "23527c16d7bdc350db79a5ebacabadb103f0dd0131a29f4885f42b5b139e7471"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.riscv64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "2328e02833bbebab9fff60137dac1fd995a01f2f07e88949deb5ebabf93fff3f"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.riscv64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
-git-tree-sha1 = "ac3a07a57aefaf3573d18588a7ca9e571b830568"
+git-tree-sha1 = "8b2a1d9e54b6d89fc9efbac860fc3bb7e53121e0"
 julia_version = "1.10.0"
 os = "macos"
 
     [[numav_julia.download]]
-    sha256 = "1ac73fad854eabbb78c44d575b73bec67e894802525a6127967185e32c46efd4"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-apple-darwin-julia_version+1.10.0.tar.gz"
+    sha256 = "f8d27b593ce9038864460f5eb22d826b0158abdbc0aae269bdd53fcf7d555eb8"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-apple-darwin-julia_version+1.10.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
-git-tree-sha1 = "a419ab5b48a5fa0cf60b876fff8a96a26d482ada"
+git-tree-sha1 = "40e03f625d6747ef02eae590c708607435bbee20"
 julia_version = "1.11.1"
 os = "macos"
 
     [[numav_julia.download]]
-    sha256 = "15b9f6fc502cad41b231b37fb5a6b00c39cb87d8b2949fc9ac2a306cb200d44b"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-apple-darwin-julia_version+1.11.1.tar.gz"
+    sha256 = "b585b94658c3456edf98101e942c6e2705d5a982f6dfa8a8963071e529a99c68"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-apple-darwin-julia_version+1.11.1.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
-git-tree-sha1 = "9c2374ea182a61356359708c10c5752845bf0614"
+git-tree-sha1 = "96e79fe238004b1d497331e34bfe526174c25f67"
 julia_version = "1.12.0"
 os = "macos"
 
     [[numav_julia.download]]
-    sha256 = "622da2771c81ec87c4a28b1ba9e7c7fb76f6077e24e40f99722cea58ed0b6474"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-apple-darwin-julia_version+1.12.0.tar.gz"
+    sha256 = "a8bc5e516fdfe5f2b6afe1f5a68d17a6a941871ed50243521c5e56d4f1b4f111"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-apple-darwin-julia_version+1.12.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
-git-tree-sha1 = "8807f040e310f9597af6472c7c56e1e87ce15663"
+git-tree-sha1 = "9398212881e336657fc6b1d78ca8cb0f0ba1aa21"
 julia_version = "1.13.0"
 os = "macos"
 
     [[numav_julia.download]]
-    sha256 = "6173acf8cebacde7fb7223218cc9cd14a3d495a5f91cc72b4b9827851400649f"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-apple-darwin-julia_version+1.13.0.tar.gz"
+    sha256 = "305fc8b8adbf1f22be0e1d68ddb8b7de4a9dd7123cf300677c510521e373225c"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-apple-darwin-julia_version+1.13.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
-git-tree-sha1 = "2bb679eb4bcb25975255d6fafae1c508fb274ced"
+git-tree-sha1 = "33a3c2311a1fe40493f89c5cd2f4c66d4079a084"
 julia_version = "1.14.0"
 os = "macos"
 
     [[numav_julia.download]]
-    sha256 = "74966e0371bf6d79c54552ac275db481297b4b1608b448effab716f50bcd3db5"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-apple-darwin-julia_version+1.14.0.tar.gz"
+    sha256 = "75bea89c291598d3c1214a1b847431b0b1ad6a7826c0a26543989b406b3d283f"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-apple-darwin-julia_version+1.14.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7699c4ec4d2f0092e484877a3ff061c070c9b131"
+git-tree-sha1 = "e8f768515d4240a6cf412649220577722eb9eda0"
 julia_version = "1.10.0"
 libc = "glibc"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "796fd51984ff15ed3c4e759cf6b0ab8a293f013e88b1eed53e675ed03b60f0ea"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "e1af21a95c668fb7c4d879cd4e3d3761887c5b332a81598cb6b50def6a168f25"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0169a6ab8b81ff4c852a49875c5710a6306e7b8f"
+git-tree-sha1 = "4cccae2a36e28a97af36d9577f15facbc3e2672a"
 julia_version = "1.11.1"
 libc = "glibc"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "8e727325196a1458009aa2f17ce80bd6259fcc846a4d51759f7bd66bf6fda3b8"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "d4661cb68a6865de99b8325031a634d6348a9f102c1b37e21a5897ce04433ef9"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "91347103faaeb3f24f8136373cff483e2c4ab21b"
+git-tree-sha1 = "19e497cabd58cd1f9ba0365111ee2f8ee33883b8"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "a1534f7f4e4b15b7d946ac224a24b3ce6d4dc90c60b131947457eb4fc21ae7d2"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "7a49f1f44fffcb85c964f24ec23cfe9855ed521caf5716d0fc3273e8070373be"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "00facd8b5b40b63d6d986aeb6d41771b0407404a"
+git-tree-sha1 = "720b7c498ff791265ef79782b1af2c2768338937"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "1cf0bb47de1b5740725a0f6f914b1f695f73b250ba3e65988a02cf35c558efc7"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "e67ca49fe11d7c8c60c99a80e69d3e309eb86794468ee1792d1bc666a1bf67c2"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "42868935631d1db83257f1084ebe375bbfbc3620"
+git-tree-sha1 = "44c4052eb5dfc83b3c81811dd2973ff7becfd3fe"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "bfbc2657c7da56d2ae9711fa5c189250c91289571390ccb74b449fd08e52cf13"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "2f26d3711fddda9317aab76834b3460348400159e62271a79ab343df576d2658"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "fe4975f513f59f16fa2888fe5f33883e5c21615e"
+git-tree-sha1 = "83346924bae96c19bec5b616670eeda463704c04"
 julia_version = "1.10.0"
 libc = "musl"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "f238937a4742286c6ec38919b0ef62837eeb15afac84115fc006b34d4f537d88"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-linux-musl-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "3a45a4c8d814beab40b390359f836e0dd68898d8c78ebf086f7baa39a7fa741b"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-linux-musl-cxx11-julia_version+1.10.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "b0f6b8d52dd30ef3d0bb6626192e819e6acfb1bb"
+git-tree-sha1 = "34d50849ee67d790307ed4724acfdea8e783e924"
 julia_version = "1.11.1"
 libc = "musl"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "30de30e7f9e57f5909f65b1ce5093c7198645138c76e7d33e88cb783c340127f"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-linux-musl-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "ec3d79fe05b224dc3bc2fd93fc73c1a8e0268b563ad3fd23ecc2c4e0e27767b2"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-linux-musl-cxx11-julia_version+1.11.1.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ac4f1e575c97843ccead83f0b33df7fff1888a61"
+git-tree-sha1 = "fa6e92556fe44937430f040b1117145d0c1533fc"
 julia_version = "1.12.0"
 libc = "musl"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "cbeda39f099a9e893e6cbc848a81bfbf46d18a6e2d8a593d5a694769b0d591bf"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-linux-musl-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "083d88bf52568ec8781127ee832818fb8f7e0c9f19bbfc86238711c0d825c7ea"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-linux-musl-cxx11-julia_version+1.12.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0cdc61a67df17b50fbe579533a9924a03d3e7993"
+git-tree-sha1 = "eef42387f0fabe40fc7532a3df53be84ed7eb353"
 julia_version = "1.13.0"
 libc = "musl"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "0163c278b4c26b9190e385f11424517d287b04476876b126ad425f3aa0dcfe29"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-linux-musl-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "5dfed6a0bd34aedfb67a5ca1c5ba5d4ca649d379f2dbe7b6082674caceff4954"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-linux-musl-cxx11-julia_version+1.13.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "21402ef52d328440f0ea7fcff0b3022436469cb6"
+git-tree-sha1 = "e105a113bf2be5460fd72b7e90be146ab9cce836"
 julia_version = "1.14.0"
 libc = "musl"
 os = "linux"
 
     [[numav_julia.download]]
-    sha256 = "6ff062c98639149a3dd6691aa8acd47e70c83767519986973d64a518da68e779"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-linux-musl-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "68079034ad9b98013d33afaa9d0b267a7b1e75941e409031d952948aea357663"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-linux-musl-cxx11-julia_version+1.14.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
-git-tree-sha1 = "1d8ef01023f506c16544af822c65cbe50a6439f5"
+git-tree-sha1 = "247ec853ff2733faafb74c63eecf65ad10d3a52a"
 julia_version = "1.10.0"
 os = "freebsd"
 
     [[numav_julia.download]]
-    sha256 = "789a7d52647b0ee8ae2f85169a561917411b754af8f0f58528581fdf0e7c279c"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-unknown-freebsd-julia_version+1.10.0.tar.gz"
+    sha256 = "bfeb685ccf874390bc025757accfc55253a04e29c2dae3d049eef5cfa8232bbd"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-unknown-freebsd-julia_version+1.10.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
-git-tree-sha1 = "3c76a1d13fd84e9b561a9114d403f9a618d19e44"
+git-tree-sha1 = "19d360e029035d341008bd2642fcd14bb736f637"
 julia_version = "1.11.1"
 os = "freebsd"
 
     [[numav_julia.download]]
-    sha256 = "2d295d0e154804215071b0da7fd5b0f120ff37102d5628ca91cb8a2439783b1d"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-unknown-freebsd-julia_version+1.11.1.tar.gz"
+    sha256 = "16066897d1d889c01af933747028264479130acde7c6eed3daf463a083ba4cef"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-unknown-freebsd-julia_version+1.11.1.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
-git-tree-sha1 = "ef166bdb0c35e8c36320ef716f19ae9b9829917c"
+git-tree-sha1 = "bd3e3060a4b6cfab86846e8c814540582d56642a"
 julia_version = "1.12.0"
 os = "freebsd"
 
     [[numav_julia.download]]
-    sha256 = "df124dd89faacc462e4a59c6c7784c5fab534a3e1123074125279ccf09473517"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-unknown-freebsd-julia_version+1.12.0.tar.gz"
+    sha256 = "004aea71015ac1016fc850d7b763abc7d0e45097b5e3b5a68f658cd6104c9edc"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-unknown-freebsd-julia_version+1.12.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
-git-tree-sha1 = "23ff8901e02a95bc306df007d734d59851f1944c"
+git-tree-sha1 = "7fb08eb97e48821ac0366a39b184b2a53a4f9c3e"
 julia_version = "1.13.0"
 os = "freebsd"
 
     [[numav_julia.download]]
-    sha256 = "612e0609bd7fed72faede8dc8c62d7dfaa1b44770d99f240bc232aa6595fc13c"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-unknown-freebsd-julia_version+1.13.0.tar.gz"
+    sha256 = "cbf3a02cb1d8ca808691caf10ec24eb80c7d56451cecef8e20498ceafa9319ce"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-unknown-freebsd-julia_version+1.13.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
-git-tree-sha1 = "8bc930a7ca666563f560d01f89ddb9dfa973bf40"
+git-tree-sha1 = "6e167be9dbcc3950f29b7e257e80cf9cbe0856d6"
 julia_version = "1.14.0"
 os = "freebsd"
 
     [[numav_julia.download]]
-    sha256 = "abf3be110abe81d40cd21faf573cc99b4cd69d7f52993a60918759280101a24a"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-unknown-freebsd-julia_version+1.14.0.tar.gz"
+    sha256 = "b1d630d56a25e0b47790fcd6acb43e68b41738583c6e0ac777c15fd4b91dc294"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-unknown-freebsd-julia_version+1.14.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "25813c0f73d5afb4f85172a1645d4031ad0aabeb"
+git-tree-sha1 = "456c1b9dd7bca9d7dfff37aace2a120a900d68e7"
 julia_version = "1.10.0"
 os = "windows"
 
     [[numav_julia.download]]
-    sha256 = "21b1552e28efec67ec8fa35433255abe796aa7b2390dfd4dd47fa77142d40faa"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-w64-mingw32-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "1051eded23098769d9e601be1c8fa4f4cbdc98894579aea83235e3623303f6ed"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-w64-mingw32-cxx11-julia_version+1.10.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f06a6c52a3d8c4abc032f968bcfaec8e87ab0356"
+git-tree-sha1 = "d6f78fa5753740276a78ba522063b11d0e16e250"
 julia_version = "1.11.1"
 os = "windows"
 
     [[numav_julia.download]]
-    sha256 = "9f594377dacae0a861ac841f054198f0fb35390e447d9e9eff3c9d3ebc41bff6"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-w64-mingw32-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "e1c54eb77ca07b5afd07e42c3b4745c04ba30e519d839a48451c4048289ab4da"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-w64-mingw32-cxx11-julia_version+1.11.1.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c267c67531507682faef2ed455fe45a426d69ab0"
+git-tree-sha1 = "9198019e9661202da9297b7053694569800447ff"
 julia_version = "1.12.0"
 os = "windows"
 
     [[numav_julia.download]]
-    sha256 = "9806882fd6dff0f25b0dd2b78cbc6ebf46cfbae549e3b0547ace8a6c1969eacd"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-w64-mingw32-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "9b26f72b731e15f5b7b193f62793b8c0897d92dc7af441b2953bccd4d78cfd90"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-w64-mingw32-cxx11-julia_version+1.12.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2fe3133861e894b774bb1520d380cb8fa90ce673"
+git-tree-sha1 = "d7fe870335448a4cb2d77f269c487056ec2c4ab8"
 julia_version = "1.13.0"
 os = "windows"
 
     [[numav_julia.download]]
-    sha256 = "768f3bda259d1f505d42d145efc02aac4909b6e8d1ab61fb054af57f227abd51"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-w64-mingw32-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "4e0d2b0f7bd264f7e6a1e5d84addb5953374243edad582e7b4f33ecb493ce02e"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-w64-mingw32-cxx11-julia_version+1.13.0.tar.gz"
 [[numav_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2fe3133861e894b774bb1520d380cb8fa90ce673"
+git-tree-sha1 = "d7fe870335448a4cb2d77f269c487056ec2c4ab8"
 julia_version = "1.14.0"
 os = "windows"
 
     [[numav_julia.download]]
-    sha256 = "768f3bda259d1f505d42d145efc02aac4909b6e8d1ab61fb054af57f227abd51"
-    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.1.0+0/numav_julia.v0.1.0.x86_64-w64-mingw32-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "4e0d2b0f7bd264f7e6a1e5d84addb5953374243edad582e7b4f33ecb493ce02e"
+    url = "https://github.com/JuliaBinaryWrappers/numav_julia_jll.jl/releases/download/numav_julia-v0.2.0+0/numav_julia.v0.2.0.x86_64-w64-mingw32-cxx11-julia_version+1.14.0.tar.gz"
