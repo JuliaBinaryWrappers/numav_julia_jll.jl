@@ -2,13 +2,11 @@
 export libnumav_julia
 
 using libcxxwrap_julia_jll
-using HDF5_jll
-using spdlog_jll
 using MKL_jll
 JLLWrappers.@generate_wrapper_header("numav_julia")
 JLLWrappers.@declare_library_product(libnumav_julia, "libnumav_julia.dll")
 function __init__()
-    JLLWrappers.@generate_init_header(libcxxwrap_julia_jll, HDF5_jll, spdlog_jll, MKL_jll)
+    JLLWrappers.@generate_init_header(libcxxwrap_julia_jll, MKL_jll)
     JLLWrappers.@init_library_product(
         libnumav_julia,
         "bin\\libnumav_julia.dll",
